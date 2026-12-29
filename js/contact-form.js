@@ -1,5 +1,5 @@
-// The form posts JSON to the address in its data-endpoint attribute (an n8n webhook, as on the
-// other sites). It only says thank you once the server has accepted the message.
+// The form posts JSON to the address in its data-endpoint attribute (the Google script in
+// google-script/). It only says thank you once the script confirms that the e-mail was sent.
 (function (root, factory) {
   if (typeof module !== 'undefined' && module.exports) module.exports = factory();
   else root.BlomqvistContactForm = factory();
@@ -46,11 +46,11 @@
     try {
       const response = await fetchFn(endpoint, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' }, // Apps Script cannot answer a preflight
         body: JSON.stringify(payload),
         signal: abort.signal,
       });
-      return response.ok ? 'sent' : 'failed';
+      return response.ok && (await response.json()).ok === true ? 'sent' : 'failed';
     } catch {
       return 'failed';
     } finally {

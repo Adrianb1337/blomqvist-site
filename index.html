@@ -23,7 +23,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <meta name="robots" content="noindex">
 </head>
 <body>
   <a class="skip-link" href="#hero">Hoppa till innehållet</a>
@@ -136,7 +135,7 @@
         <img src="img/pair.webp" srcset="img/pair-s.webp 900w, img/pair.webp 1800w" sizes="(max-width: 860px) 100vw, 54vw" width="1800" height="1100" loading="lazy" alt="Den frästa aluminiumdetaljen bredvid den formsprutade kåpan">
       </div>
       <!-- data-endpoint: address that receives the messages (POST, JSON). Empty = not connected yet. -->
-      <form id="contact-form" data-demo data-endpoint="" novalidate>
+      <form id="contact-form" data-endpoint="https://script.google.com/macros/s/AKfycbyybmWR2I7pWozfgYr1-qyHSXeI3os34cDiF5hZXXI4t2luqoKUsLmH7bbH2ZPKxJbXkw/exec" novalidate>
         <div class="form-field">
           <label for="contact-name">Namn</label>
           <input type="text" id="contact-name" name="name" autocomplete="name" maxlength="120" required>
@@ -154,6 +153,7 @@
           <input type="text" id="contact-hp" name="hp" tabindex="-1" autocomplete="off">
         </div>
         <button class="button button--red" type="submit" data-i18n="kontakt.submit">Skicka förfrågan</button>
+        <p class="form-legal">Så hanterar vi dina uppgifter: <a href="integritetspolicy.html">integritetspolicy</a>.</p>
         <p class="form-status" role="status"></p>
       </form>
     </section>
@@ -164,6 +164,7 @@
     <img class="footer-logo" src="img/logo.svg" width="522" height="102" loading="lazy" alt="">
     <p>&copy; <span id="footer-year">2026</span> Blomqvist Components. <a class="keep" href="mailto:addeb04@gmail.com">addeb04@gmail.com</a><i> · </i><a class="keep" href="tel:+46761917620">076-191 76 20</a><i> · </i><span class="keep">Gnosjö, Sverige</span></p>
     <p class="footer-legal">Blomqvist Components är en enskild firma som drivs av Adrian Blomqvist, Ågatan 16, Gnosjö. Godkänd för F-skatt.</p>
+    <p class="footer-legal"><a href="integritetspolicy.html">Integritetspolicy</a></p>
   </footer>
 
   <script src="js/motion-utils.js"></script>

@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://blomqvistcomponents.se/sitemap.xml

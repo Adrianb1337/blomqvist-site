@@ -233,6 +233,19 @@ footer { padding: clamp(2.5rem, 5vw, 4.5rem) var(--gutter); font: var(--on-red-t
 .footer-legal { margin-top: 1.25rem; max-width: 46rem; font: var(--on-red-small)/1.5 var(--font); }
 .contact-details a, footer a { text-decoration: none; }
 :is(.contact-details, footer) a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.form-legal { font-size: 1rem; line-height: 1.45; color: var(--color-ink-soft); }
+footer .footer-legal a { text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Privacy policy */
+.policy { padding: calc(var(--header) + clamp(3rem, 7vw, 6rem)) var(--gutter) clamp(4rem, 8vw, 7rem); background: var(--color-snow); border-radius: 0 0 var(--r-sheet) var(--r-sheet); }
+.policy > * { max-width: 44rem; margin-inline: auto; }
+.policy h1 { margin-bottom: 1.5rem; font-size: clamp(2.1rem, 6vw, 4.2rem); hyphens: auto; }
+.policy h2 { margin-top: 2.75rem; margin-bottom: 0.75rem; font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.02em; }
+.policy p + p, .policy ul + p { margin-top: 1rem; }
+.policy ul { margin-block: 1rem 0; padding-left: 1.25rem; }
+.policy li + li { margin-top: 0.5rem; }
+.policy .policy-date { margin-top: 2.75rem; color: var(--color-ink-soft); }
+.policy-back { padding: 0.65rem 1.15rem; background: var(--color-lime); border-radius: 99rem; font-size: 1rem; font-weight: 560; line-height: 1.45; text-decoration: none; white-space: nowrap; }
 
 /* Entrances */
 .word { display: inline-block; }
