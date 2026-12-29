@@ -10,7 +10,7 @@
     sending: 'Skickar…',
     sent: 'Tack! Vi hör av oss inom kort.',
     demo: 'Förhandsvisning: inget skickades, formuläret är inte kopplat än.',
-    failed: 'Meddelandet kunde inte skickas. Det du skrev finns kvar, så försök igen eller mejla hej@blomqvistcomponents.se.',
+    failed: 'Meddelandet kunde inte skickas. Det du skrev finns kvar, så försök igen eller mejla addeb04@gmail.com.',
   };
 
   function validateContactForm(values) {

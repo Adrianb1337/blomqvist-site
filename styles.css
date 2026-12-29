@@ -230,6 +230,9 @@ header {
 
 .footer-logo { width: min(100%, 22rem); margin-bottom: 1.75rem; }
 footer { padding: clamp(2.5rem, 5vw, 4.5rem) var(--gutter); font: var(--on-red-text)/1.4 var(--font); letter-spacing: -0.012em; color: var(--color-snow); }
+.footer-legal { margin-top: 1.25rem; max-width: 46rem; font: var(--on-red-small)/1.5 var(--font); }
+.contact-details a, footer a { text-decoration: none; }
+:is(.contact-details, footer) a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 
 /* Entrances */
 .word { display: inline-block; }
