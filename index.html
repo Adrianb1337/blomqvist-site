@@ -33,6 +33,7 @@
       <a href="#vad-vi-gor">Vad vi gör</a>
       <a href="#process">Hur vi jobbar</a>
       <a href="#varfor-blomqvist">Varför Blomqvist</a>
+      <a href="#om-oss">Om oss</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
     <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Meny</button>
@@ -128,6 +129,21 @@
     </section>
 
     <div class="sheet">
+    <section id="om-oss">
+      <div class="about-lead">
+        <h2 data-rise data-i18n="om-oss.heading">Om oss</h2>
+        <p class="about-statement" data-reveal data-i18n="om-oss.lead"><span class="sr-only">Blomqvist Components</span><span class="about-name" aria-hidden="true"><svg viewBox="0 0 68 100"><path fill="#F42902" fill-rule="evenodd" d="M7 0H34C43.008 0 51.257 5.044 55.363 13.063C59.468 21.081 58.737 30.723 53.471 38.031C53.064 38.596 52.784 39.233 52.64 39.9H25.4V54.4H-0L0 7C0 3.134 3.134 0 7 0Z"/><path fill="#1F0B06" fill-rule="evenodd" d="M54.732 45.1C54.734 45.101 54.736 45.103 54.738 45.104C65.691 52.468 70.544 66.125 66.695 78.749C62.846 91.374 51.198 100 38 100H7C3.134 100 0 96.866 0 93V59.6H30.6V45.1H54.732Z"/></svg>lomqvist Components</span> drivs av <span class="keep">Alvin och Adrian</span> Blomqvist i Gnosjö.</p>
+        <p class="about-film" data-reveal data-i18n="om-oss.film">Filmen visar hela vägen från er skiss till färdig leverans, på 50 sekunder.</p>
+      </div>
+      <figure class="film" data-reveal>
+        <video controls playsinline preload="none" poster="film/om-oss.webp" width="1920" height="1080" aria-label="Film om Blomqvist Components: från skiss och ritning via CNC-fräsning, formsprutning och 3D-printing till kvalitetssäkring och leverans">
+          <source src="film/om-oss-s.mp4" type="video/mp4" media="(max-width: 860px)">
+          <source src="film/om-oss.mp4" type="video/mp4">
+        </video>
+        <button class="film-play" type="button" aria-label="Spela filmen"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L19.5 12z"/></svg></span></button>
+      </figure>
+    </section>
+
     <section id="kontakt">
       <div class="contact-lead">
         <h2 data-rise data-i18n="kontakt.heading">Redo att diskutera er nästa del?</h2>
@@ -172,6 +188,7 @@
   <script src="js/sequence.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/contact-form.js"></script>
+  <script src="js/film.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

@@ -32,7 +32,10 @@ document.addEventListener('DOMContentLoaded', function () {
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section[id]').forEach((section) => spy.observe(section));
 
-  if (window.BlomqvistMotion.prefersReducedMotion(window.matchMedia.bind(window))) return;
+  window.BlomqvistFilm.attachFilm(document.querySelector('.film'));
+
+  const still = window.BlomqvistMotion.prefersReducedMotion(window.matchMedia.bind(window));
+  if (still) return;
   window.BlomqvistSequence.init(document.getElementById('sequence'));
   window.BlomqvistPage.init();
 });
