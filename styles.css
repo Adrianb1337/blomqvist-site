@@ -211,6 +211,11 @@ header {
 .film.is-ready .film-play { position: absolute; inset: 0; display: grid; place-items: center; width: 100%; padding: 0; border: 0; background: none; border-radius: var(--r-card); cursor: pointer; }
 .film-play span { display: grid; place-items: center; width: clamp(4.25rem, 8vw, 7.5rem); aspect-ratio: 1; border-radius: 50%; background: var(--color-lime); color: var(--color-ink); box-shadow: 0 1rem 3rem rgb(31 11 6 / 0.3); transition: transform 0.45s var(--spring), opacity 0.25s; }
 .film-play svg { width: 60%; margin-left: 4%; fill: currentColor; }
+.film-play span::after { content: ''; grid-area: 1 / 1; width: 58%; aspect-ratio: 1; border: 0.22rem solid; border-right-color: transparent; border-radius: 50%; opacity: 0; }
+.film-play svg { grid-area: 1 / 1; transition: opacity 0.15s; }
+.is-starting .film-play svg { opacity: 0; }
+.is-starting .film-play span::after { opacity: 1; animation: turn 0.9s linear infinite; }
+@keyframes turn { to { transform: rotate(1turn); } }
 .film-play:active span { transform: scale(0.92); }
 .is-playing .film-play span { opacity: 0; transform: scale(0.7); }
 @media (hover: hover) { .film:not(.is-playing) .film-play:hover span { transform: scale(1.08); } }
