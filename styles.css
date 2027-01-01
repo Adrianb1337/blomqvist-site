@@ -278,6 +278,50 @@ footer .footer-legal a { text-decoration: underline; text-underline-offset: 0.2e
 .policy .policy-date { margin-top: 2.75rem; color: var(--color-ink-soft); }
 .policy-back { padding: 0.65rem 1.15rem; background: var(--color-lime); border-radius: 99rem; font-size: 1rem; font-weight: 560; line-height: 1.45; text-decoration: none; white-space: nowrap; }
 
+/* The way to the price page, last on the front page */
+.price-call { padding: 0 var(--gutter) var(--gap); }
+.price-call > div { display: grid; justify-items: start; gap: 1.25rem; padding: clamp(1.75rem, 4vw, 4rem); border-radius: var(--r-card); background: var(--color-lime); }
+.price-call p { font-size: var(--size-statement); font-weight: 500; line-height: 1.28; letter-spacing: -0.02em; max-width: 24em; }
+.price-call .button { margin-top: 0.75rem; }
+
+/* Price page */
+.price-page { padding: calc(var(--header) + 1rem) calc(var(--gutter) - 0.5rem) 0; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1rem; align-items: start; overflow: visible; }
+.price-page [hidden] { display: none; }
+#price-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding: clamp(1.5rem, 3.6vw, 3.5rem); background: var(--color-snow); border-radius: var(--r-sheet); }
+#price-form h1 { font-size: clamp(2.2rem, 4.4vw, 4.4rem); }
+#price-form .button { justify-self: start; }
+.price-lead { margin-top: -0.75rem; color: var(--color-ink-soft); }
+.price-page fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.price-page legend { padding: 0; margin-bottom: 0.5rem; font-size: 1rem; font-weight: 560; }
+.price-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+.price-row label { font-weight: 450; }
+.price-page :is(input:not([type='radio']), select) { background-color: var(--color-panel); }
+.form-field select {
+  width: 100%; padding: 1rem 2.75rem 1rem 1.15rem; appearance: none; color: var(--color-ink); border: 2px solid transparent; border-radius: var(--r-field); font: 450 1.0625rem/1.45 var(--font);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231F0B06' stroke-width='2'/%3E%3C/svg%3E") right 1.15rem center / 0.8rem no-repeat;
+}
+.choice > div { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.4rem; }
+.choice label { position: relative; }
+.choice input { position: absolute; opacity: 0; }
+.choice span { display: grid; place-items: center; min-height: 3.25rem; padding: 0 0.3rem; border-radius: 99rem; background: var(--color-panel); font-size: clamp(0.8125rem, 3.5vw, 1.0625rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.015em; text-align: center; cursor: pointer; transition: background 0.2s; }
+.choice input:checked + span { background: var(--color-ink); color: var(--color-snow); }
+.choice input:focus-visible + span { outline: 3px solid var(--color-ink); outline-offset: 3px; }
+.price-hint { margin-top: -1.1rem; font-size: 1rem; color: var(--color-ink-soft); }
+.price-more summary { width: fit-content; font-size: 1rem; font-weight: 560; cursor: pointer; }
+.price-more > div { display: grid; gap: 1.75rem; padding-top: 1.5rem; }
+#price-result { position: sticky; top: calc(var(--header) + 1rem); scroll-margin-top: calc(var(--header) + 1rem); padding: clamp(1.5rem, 3vw, 3rem); background: var(--color-lime); border-radius: var(--r-sheet); outline: none; }
+#price-result h2 { font-size: var(--size-sub); letter-spacing: -0.034em; }
+.price-answer { display: grid; gap: 0.5rem; margin-top: 1rem; font-weight: 500; }
+.price-unit { margin-top: 0.75rem; font-size: clamp(2.2rem, 4vw, 4rem); font-weight: 640; font-stretch: 112%; line-height: 1; letter-spacing: -0.045em; animation: arrive 0.6s var(--ease) both; }
+.price-answer .button { justify-self: start; margin-block: 1.25rem 0.75rem; }
+.price-terms { font-size: 1rem; line-height: 1.45; }
+@media (max-width: 860px) {
+  .price-page { grid-template-columns: minmax(0, 1fr); padding-inline: 0.75rem; }
+  #price-result { position: static; }
+  .choice > div { gap: 0.3rem; }
+  .price-call .button, #price-form .button, .price-answer .button { justify-self: stretch; width: 100%; }
+}
+
 /* Entrances */
 .word { display: inline-block; }
 [data-rise] .word { overflow: clip; padding: 0.14em 0.1em; margin: -0.14em -0.1em; }
