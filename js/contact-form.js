@@ -101,12 +101,6 @@
   function attachContactForm(form) {
     if (!form) return;
     const openedAt = Date.now();
-    // A part that was just priced on rakna-pris.html is written into the message.
-    try {
-      const part = sessionStorage.getItem('blomqvist-del');
-      if (part && !form.elements.message.value) form.elements.message.value = part;
-      sessionStorage.removeItem('blomqvist-del');
-    } catch { /* storage is blocked: the message starts empty */ }
     const button = form.querySelector('button[type="submit"]');
     const label = button.textContent;
     const status = form.querySelector('[role="status"]');
