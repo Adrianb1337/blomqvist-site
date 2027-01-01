@@ -143,6 +143,9 @@ header {
 .service--moulded { grid-template-columns: 4fr 8fr; margin-top: clamp(3rem, 6vw, 6rem); }
 .service--moulded .frame { order: 2; aspect-ratio: 1.42; }
 .service--moulded img { background: var(--color-panel); }
+.service--print { grid-template-columns: 7fr 5fr; margin-top: clamp(3rem, 6vw, 6rem); }
+.service--print .frame { aspect-ratio: 1.16; }
+.service--print img { background: var(--color-red); }
 .note { margin: clamp(3rem, 5vw, 5rem) var(--gutter) 0; max-width: 32em; color: var(--color-ink-soft); }
 
 /* Statement that fills in as it is read */
@@ -299,7 +302,7 @@ footer .footer-legal a { text-decoration: underline; text-underline-offset: 0.2e
 
   .intro, .stats, .reasons article, #kontakt { grid-template-columns: 1fr; }
   .about-lead { width: auto; }
-  .service, .service--cnc, .service--moulded { grid-template-columns: 1fr; gap: 1.5rem; }
+  .service, .service--cnc, .service--moulded, .service--print { grid-template-columns: 1fr; gap: 1.5rem; }
   .service--moulded .frame { order: 0; aspect-ratio: 1.2; }
   .service-text { padding-inline: 0.25rem; }
 
